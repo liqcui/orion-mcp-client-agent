@@ -1,0 +1,183 @@
+======================================================================================================================================================
+UUID METRICS COMPARISON REPORT
+======================================================================================================================================================
+
+BASELINE (UUID-2):
+  uuid: 95eb6eff-08de-4039-a797-977ac6e0c5a3
+  clusterName: N/A
+  ocpVersion: N/A
+  benchmark: N/A
+  jobStatus: N/A
+  platform: N/A
+  networkType: N/A
+  executionDate: N/A
+  totalNodesCount: N/A
+  workerNodesCount: N/A
+
+UUID-1 (COMPARISON):
+  uuid: 25e4439e-a477-4086-b0aa-1f3b833e52e7
+  clusterName: liqcui-oc4l2udn-75rxg
+  ocpVersion: 4.22.0-0.nightly-2025-12-14-165206
+  benchmark: udn-density-pods
+  jobStatus: success
+  platform: AWS
+  networkType: OVNKubernetes
+  executionDate: 2025-12-17T04:22:15Z
+  totalNodesCount: 30
+  workerNodesCount: 24
+
+UUID-3 (COMPARISON):
+  uuid: 6ccd2597-7e9d-41b8-83d5-e2e79e51020a
+  clusterName: liqcui-ocp4l2udn-zmj76
+  ocpVersion: 4.22.0-0.nightly-2025-12-14-165206
+  benchmark: udn-density-pods
+  jobStatus: failure
+  platform: AWS
+  networkType: OVNKubernetes
+  executionDate: 2025-12-17T06:14:31Z
+  totalNodesCount: 30
+  workerNodesCount: 24
+
+======================================================================================================================================================
+METRICS COMPARISON TABLE
+======================================================================================================================================================
+Metric Name                                   Mode/Label                                   UUID-1          UUID-2          UUID-3       U1-U2%       U3-U2%  U1 Status  U3 Status
+======================================================================================================================================================
+99thEtcdDiskWalFsyncDurationSeconds           container:etcd-metrics                     9.83e-03             N/A             N/A          N/A          N/A        N/A        N/A
+avg-ro-apicalls-latency                       resource:clusterrolebindings                    N/A        5.74e+01             N/A          N/A          N/A        N/A        N/A
+avg-ro-apicalls-latency                       resource:daemonsets                             N/A        4.95e-03             N/A          N/A          N/A        N/A        N/A
+cgroupCPU                                     id:/system.slice                           6.55e-01             N/A             N/A          N/A          N/A        N/A        N/A
+cgroupCPU                                     id:/system.slice/crio.service              7.43e-03             N/A             N/A          N/A          N/A        N/A        N/A
+cgroupCPU                                     id:/system.slice/ovs-vswitchd.serv         1.66e-02             N/A             N/A          N/A          N/A        N/A        N/A
+cgroupCPUSeconds-Infra                        id:/kubepods.slice                         3.24e+04             N/A             N/A          N/A          N/A        N/A        N/A
+cgroupCPUSeconds-Infra                        id:/system.slice                           1.11e+04             N/A             N/A          N/A          N/A        N/A        N/A
+cgroupCPUSeconds-Infra                        id:/system.slice/kubelet.service           2.32e+03             N/A             N/A          N/A          N/A        N/A        N/A
+cgroupCPUSeconds-Workers                      id:/system.slice/crio.service                   N/A        1.04e+04             N/A          N/A          N/A        N/A        N/A
+cgroupCPUSeconds-Workers                      id:/system.slice/ovs-vswitchd.serv              N/A        4.39e+04             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:alertmanager                          N/A             N/A        1.38e-01          N/A          N/A        N/A        N/A
+containerCPU                                  container:check-endpoints                  2.58e-01             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:cluster-cloud-controller         4.69e-02             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:cluster-olm-operator             4.69e-01             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:csi-driver                       1.21e-02             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:csi-liveness-probe               1.64e-02             N/A        1.76e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:csi-node-driver-registra              N/A             N/A        2.28e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:dns                              2.35e-01             N/A        3.11e-01          N/A          N/A        N/A        N/A
+containerCPU                                  container:etcd                             2.37e+01             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:exporter                         7.77e-05             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:extractor                        2.46e-01             N/A        2.91e-01          N/A          N/A        N/A        N/A
+containerCPU                                  container:iptables-alerter                      N/A             N/A        9.94e-01          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-apiserver-cert-rege         9.12e-03             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-controller-manager          1.78e+01             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-controller-manager-         8.30e-03             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-multus                      1.78e-02             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-rbac-proxy                  1.61e-02             N/A        1.72e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-rbac-proxy-crio             2.58e-02             N/A        3.94e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-rbac-proxy-machine-         9.77e-03             N/A        1.04e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-rbac-proxy-main                  N/A             N/A        1.57e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-rbac-proxy-metrics               N/A             N/A        3.94e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-rbac-proxy-node             1.41e-02             N/A        1.32e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-rbac-proxy-ovn-metr         1.19e-02             N/A        8.84e-03          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-rbac-proxy-thanos           2.02e-02             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-rbac-proxy-web              1.20e-01             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-scheduler                   2.02e+00             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:kube-storage-version-mig              N/A             N/A        1.01e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:machine-config-controlle              N/A             N/A        7.96e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:machine-config-daemon            2.59e-01             N/A        1.14e-01          N/A          N/A        N/A        N/A
+containerCPU                                  container:multus-admission-control              N/A             N/A        4.18e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:nbdb                             2.44e-01             N/A        1.33e-01          N/A          N/A        N/A        N/A
+containerCPU                                  container:network-check-target-con         7.79e-03             N/A        5.90e-03          N/A          N/A        N/A        N/A
+containerCPU                                  container:network-metrics-daemon           2.37e-02             N/A        5.03e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:node-ca                          5.93e-02             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:node-exporter                    3.76e-01             N/A        2.24e+00          N/A          N/A        N/A        N/A
+containerCPU                                  container:northd                           1.57e+00             N/A        1.69e-02          N/A          N/A        N/A        N/A
+containerCPU                                  container:openshift-apiserver              6.07e+00             N/A        2.30e+00          N/A          N/A        N/A        N/A
+containerCPU                                  container:ovn-acl-logging                  4.73e-02             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:ovn-controller                   4.31e-01             N/A        7.89e-01          N/A          N/A        N/A        N/A
+containerCPU                                  container:ovnkube-controller               2.67e+01             N/A        2.31e+01          N/A          N/A        N/A        N/A
+containerCPU                                  container:prometheus-operator-admi         5.12e-02             N/A             N/A          N/A          N/A        N/A        N/A
+containerCPU                                  container:router                                N/A             N/A        3.36e-01          N/A          N/A        N/A        N/A
+containerCPU                                  container:sbdb                             2.89e-01             N/A        1.44e-01          N/A          N/A        N/A        N/A
+containerCPU                                  container:serve-healthcheck-canary         7.08e-04             N/A        8.03e-04          N/A          N/A        N/A        N/A
+containerCPU                                  container:tuned                                 N/A             N/A        4.63e-02          N/A          N/A        N/A        N/A
+containerMemory                               container:alertmanager                          N/A        3.54e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:approver                              N/A        2.55e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:cloud-controller-manager              N/A             N/A        2.23e+07          N/A          N/A        N/A        N/A
+containerMemory                               container:cluster-samples-operator              N/A        1.86e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:controller-manager                    N/A        2.55e+08             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:csi-driver                            N/A        1.50e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:csi-liveness-probe                    N/A        1.02e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:csi-node-driver-registra              N/A        1.66e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:dns                                   N/A        5.07e+07        6.10e+07          N/A       +20.4%        N/A       FAIL
+containerMemory                               container:dns-node-resolver                     N/A        1.06e+06             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:exporter                              N/A        4.63e+06             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:extractor                             N/A        2.58e+05             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:iptables-alerter                      N/A        5.22e+05             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-apiserver-check-end              N/A        5.06e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-apiserver-insecure-              N/A        2.00e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-controller-manager               N/A        2.04e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-controller-manager-              N/A             N/A        1.60e+07          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-multus                           N/A        3.48e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-multus-additional-c              N/A        4.50e+05             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-rbac-proxy                       N/A        1.77e+07        1.70e+07          N/A        -3.7%        N/A       PASS
+containerMemory                               container:kube-rbac-proxy-crio                  N/A        1.80e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-rbac-proxy-machine-              N/A        1.75e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-rbac-proxy-node                  N/A        1.60e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:kube-rbac-proxy-ovn-metr              N/A        1.76e+07        1.73e+07          N/A        -1.7%        N/A       PASS
+containerMemory                               container:kube-rbac-proxy-web                   N/A        2.65e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:machine-config-daemon                 N/A        3.39e+07        3.69e+07          N/A        +8.7%        N/A       PASS
+containerMemory                               container:machine-healthcheck-cont              N/A        2.90e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:manager                               N/A             N/A        2.10e+07          N/A          N/A        N/A        N/A
+containerMemory                               container:nbdb                                  N/A        1.13e+08        1.16e+08          N/A        +2.4%        N/A       PASS
+containerMemory                               container:network-check-target-con              N/A             N/A        9.87e+06          N/A          N/A        N/A        N/A
+containerMemory                               container:network-metrics-daemon                N/A        2.25e+07        2.36e+07          N/A        +5.1%        N/A       PASS
+containerMemory                               container:networking-console-plugi              N/A        1.59e+06             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:node-ca                               N/A        1.03e+06        1.02e+06          N/A        -0.4%        N/A       PASS
+containerMemory                               container:node-exporter                         N/A             N/A        2.48e+07          N/A          N/A        N/A        N/A
+containerMemory                               container:northd                                N/A        7.26e+08        7.22e+08          N/A        -0.6%        N/A       PASS
+containerMemory                               container:ovn-acl-logging                       N/A        9.81e+05             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:ovn-controller                        N/A             N/A        1.50e+09          N/A          N/A        N/A        N/A
+containerMemory                               container:ovnkube-controller                    N/A        1.36e+09             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:prometheus-operator-admi              N/A        2.20e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:resizer-kube-rbac-proxy               N/A        1.74e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:sbdb                                  N/A        6.38e+08        6.36e+08          N/A        -0.3%        N/A       PASS
+containerMemory                               container:serve-healthcheck-canary              N/A        4.20e+07             N/A          N/A          N/A        N/A        N/A
+containerMemory                               container:tuned                                 N/A        3.50e+07        3.89e+07          N/A       +11.2%        N/A       PASS
+etcdVersion                                   cluster_version:3.6                        3.00e+00             N/A             N/A          N/A          N/A        N/A        N/A
+kubeletMemory                                 node:ip-10-0-18-85.us-east-2.compu              N/A        4.83e+08             N/A          N/A          N/A        N/A        N/A
+kubeletMemory                                 node:ip-10-0-37-119.us-east-2.comp              N/A        4.22e+08             N/A          N/A          N/A        N/A        N/A
+kubeletMemory                                 node:ip-10-0-44-51.us-east-2.compu              N/A        5.30e+08             N/A          N/A          N/A        N/A        N/A
+kubeletMemory                                 node:ip-10-0-48-227.us-east-2.comp              N/A             N/A        3.73e+08          N/A          N/A        N/A        N/A
+kubeletMemory                                 node:ip-10-0-49-146.us-east-2.comp              N/A        5.64e+08             N/A          N/A          N/A        N/A        N/A
+kubeletMemory                                 node:ip-10-0-50-161.us-east-2.comp              N/A        5.10e+08             N/A          N/A          N/A        N/A        N/A
+kubeletMemory                                 node:ip-10-0-66-83.us-east-2.compu              N/A        5.52e+08             N/A          N/A          N/A        N/A        N/A
+kubeletMemory                                 node:ip-10-0-73-126.us-east-2.comp              N/A        5.01e+08             N/A          N/A          N/A        N/A        N/A
+max-99thEtcdDiskBackendCommit                 aggregate                                       N/A        7.02e-03             N/A          N/A          N/A        N/A        N/A
+max-99thEtcdDiskWalFsync                      aggregate                                  2.60e-02             N/A             N/A          N/A          N/A        N/A        N/A
+max-cpu-multus                                container:kube-multus                      7.05e-02             N/A             N/A          N/A          N/A        N/A        N/A
+max-cpu-multus                                container:kube-rbac-proxy                  6.89e-04             N/A             N/A          N/A          N/A        N/A        N/A
+max-cpu-multus                                container:multus-admission-control         5.57e-02             N/A             N/A          N/A          N/A        N/A        N/A
+max-cpu-openshift-apiserver                   aggregate                                       N/A        2.79e-02             N/A          N/A          N/A        N/A        N/A
+max-cpu-ovnkube-node                          container:ovnkube-controller               1.68e+00             N/A             N/A          N/A          N/A        N/A        N/A
+max-cpu-ovnkube-node                          container:sbdb                             6.69e-02             N/A             N/A          N/A          N/A        N/A        N/A
+max-memory-openshift-apiserver                aggregate                                  4.50e+08             N/A             N/A          N/A          N/A        N/A        N/A
+max-memory-ovnkube-node                       container:nbdb                                  N/A        1.26e+08             N/A          N/A          N/A        N/A        N/A
+max-memory-ovnkube-node                       container:ovn-controller                   1.51e+09             N/A             N/A          N/A          N/A        N/A        N/A
+max-memory-ovnkube-node                       container:ovnkube-controller                    N/A        1.41e+09             N/A          N/A          N/A        N/A        N/A
+memory-masters                                aggregate                                       N/A             N/A        1.32e+10          N/A          N/A        N/A        N/A
+memory-multus                                 container:kube-multus                           N/A             N/A        3.22e+07          N/A          N/A        N/A        N/A
+memory-router                                 aggregate                                  8.69e+07             N/A             N/A          N/A          N/A        N/A        N/A
+nodeCPUSeconds-Masters                        mode:idle                                       N/A             N/A        9.72e+04          N/A          N/A        N/A        N/A
+nodeCPUSeconds-Masters                        mode:system                                     N/A             N/A        1.22e+04          N/A          N/A        N/A        N/A
+nodeCPUSeconds-Workers                        mode:iowait                                1.02e+03             N/A             N/A          N/A          N/A        N/A        N/A
+nodeCPUSeconds-Workers                        mode:softirq                               2.32e+03             N/A             N/A          N/A          N/A        N/A        N/A
+nodeRoles                                     container:kube-rbac-proxy-main                  N/A             N/A        1.00e+00          N/A          N/A        N/A        N/A
+podStatusCount                                phase:Succeeded                                 N/A        4.00e+01             N/A          N/A          N/A        N/A        N/A
+replicaSetCount                               aggregate                                  1.17e+02             N/A             N/A          N/A          N/A        N/A        N/A
+routeCount                                    aggregate                                  9.00e+00             N/A             N/A          N/A          N/A        N/A        N/A
+======================================================================================================================================================
+
+SUMMARY:
+Total metrics compared: 131
+UUID-1 vs UUID-2: 0 PASS, 0 FAIL
+UUID-3 vs UUID-2: 9 PASS, 1 FAIL
+======================================================================================================================================================

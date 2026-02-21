@@ -1,0 +1,38 @@
+# Orion MCP Client - Combined Requirements
+# Includes dependencies for both the basic client and the AI-powered chat interface
+
+# ============================================
+# Core MCP Framework
+# ============================================
+mcp>=1.12.0
+pydantic>=2.11.0
+pydantic-core>=2.33.0
+typing-extensions>=4.15.0
+
+# ============================================
+# MCP Client Transport
+# ============================================
+anyio>=4.5.0
+httpx>=0.27.1
+httpx-sse>=0.4.0
+
+# ============================================
+# Chat Interface - Web Framework
+# ============================================
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# ============================================
+# Chat Interface - LLM & Agent Framework
+# ============================================
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-google-genai>=2.0.0
+langgraph>=0.0.20
+
+# ============================================
+# Optional - Image Processing
+# ============================================
+pillow>=10.0.0
