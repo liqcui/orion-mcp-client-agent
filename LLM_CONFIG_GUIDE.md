@@ -101,7 +101,7 @@ EOF
 
 ### Example 1: Google Gemini 1.5 Flash (Fast & Free Tier)
 ```bash
-OPENAI_API_KEY=AIzaSyXXXXXXXXXXXXXXXXXXXXXXXX
+OPENAI_API_KEY=your_api_key_here
 BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
 MODEL=gemini-1.5-flash
 ```
